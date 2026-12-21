@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RV Tutorial | Learning & Admissions</title>
+  <meta name="description" content="RV Tutorial in Santosh Bhuvan, Nallasopara. Classes and admission enquiries. Contact the tutorial to confirm courses, timings and availability." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --bg-alt: #F8FAFC;
+      --surface: #FFFFFF;
+      --surface-alt: #F1F5F9;
+      --ink: #0F172A;
+      --ink-muted: #475569;
+      --primary: #102A56; /* Professional navy */
+      --primary-hover: #0B1F40;
+      --accent: #C9A44C; /* Subtle gold */
+      --accent-glow: rgba(16, 42, 86, 0.10);
+      --border: #E2E8F0;
+      --green: #16A34A;
+      --radius: 16px;
+      --max: 1200px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      position: relative;
+      overflow-x: hidden;
+    }
+    
+    /* Background Watermark Pattern with "RV Tutorial / RV Tutorial /" */
+    body::before {
+      content: "RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial / RV Tutorial /";
+      position: fixed;
+      top: -50%;
+      left: -50%;
+      width: 200vw;
+      height: 200vh;
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      color: rgba(16, 42, 86, 0.03);
+      line-height: 3.5rem;
+      word-spacing: 2rem;
+      transform: rotate(-15deg);
+      pointer-events: none;
+      z-index: 0;
+      white-space: normal;
+    }
+    @media (max-width: 1024px) {
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 960px) {
+      .hero-grid, .contact-grid { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      nav {
+        position: absolute;
+        top: 80px;
+        left: 0;
+        right: 0;
+        background: #FFFFFF;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px;
+        display: none;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+      }
+      nav.open { display: flex; }
+      .nav-cta { margin-left: 0; text-align: center; margin-top: 8px; }
+      .menu-btn { display: inline-flex; }
+      .grid-3, .grid-2, .grid-4 { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0; }
+      .section { padding: 56px 0; }
+    }
+
+    .privacy-note { color: var(--ink-muted); font-size: .82rem; line-height: 1.55; margin-top: 10px; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    img { max-width: 100%; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+    @media (max-width: 480px) { .container { width: min(100% - 28px, var(--max)); } .nav-wrap { min-height: 70px; } .brand { font-size: 1.05rem; } .menu-btn { min-width: 44px; min-height: 44px; } .btn { min-height: 44px; } input, select, textarea { font-size: 16px; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#home" class="brand" data-page="home">
+        <div class="brand-logo-box" id="headerLogoBox" title="Click to upload class logo">
+          <!-- Official High-End Vector Crest Logo -->
+          <svg viewBox="0 0 100 100" width="100%" height="100%" aria-label="RV Tutorial Crest Logo">
+            <rect width="100" height="100" fill="url(#gradLogo)"/>
+            <defs>
+              <linearGradient id="gradLogo" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#102A56"/>
+                <stop offset="100%" stop-color="#244A7C"/>
+              </linearGradient>
+            </defs>
+            <path d="M50 15 L85 30 L85 55 C85 75, 50 90, 50 90 C50 90, 15 75, 15 55 L15 30 Z" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+            <text x="50" y="58" font-family="'Outfit', sans-serif" font-weight="900" font-size="34" fill="#FFFFFF" text-anchor="middle">RV</text>
+          </svg>
+          <input type="file" accept="image/*" class="brand-logo-upload" id="brandLogoInput" aria-label="Upload Logo" />
+        </div>
+        RV Tutorial
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-controls="mainNav" aria-expanded="false" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav id="mainNav">
+        <a href="#home" class="nav-link active" data-page="home">Home</a>
+        <a href="#about" class="nav-link" data-page="about">About</a>
+        <a href="#teachers" class="nav-link" data-page="teachers">Teachers</a>
+        <a href="#toppers10" class="nav-link" data-page="toppers10">10th Toppers</a>
+        <a href="#toppers12" class="nav-link" data-page="toppers12">12th Toppers</a>
+        <a href="#scholarship" class="nav-link" data-page="scholarship">Scholarship</a>
+        <a href="#celebrations" class="nav-link" data-page="celebrations">Events</a>
+        <a href="#courses" class="nav-link" data-page="courses">Courses</a>
+        <a href="#thoughts" class="nav-link" data-page="thoughts">Thoughts</a>
+        <a href="#contact" class="nav-link" data-page="contact">Contact</a>
+        <a href="#contact" data-page="contact" class="nav-cta">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- OWNER REVIEW REQUIRED: verify address, phone/WhatsApp, opening hours, course list, fees, faculty, results, offers and all photos before publishing. -->
+  <main>
+    <!-- PAGE 1: HOME -->
+    <div id="page-home" class="page-view active">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow">Santosh Bhuvan, Nallasopara</span>
+            <h1>Where every child learns with <em>care</em> &amp; confidence.</h1>
+            <p>Welcome to RV Tutorial! We teach students from <strong>1st Std to 12th Std</strong> in a friendly, supportive classroom. We are open every day from <strong>9:00 AM to 9:00 PM</strong>, led by <strong>Ram Sir</strong>.</p>
+            <div class="btn-row">
+              <button class="btn btn-primary" data-goto="about">Explore Programs →</button>
+              <a href="#contact" class="btn btn-outline">Contact number to be confirmed</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <span class="eyebrow" style="margin-bottom:8px;">At a Glance</span>
+            <h3 style="font-size:1.6rem; margin-bottom:10px;">RV Tutorial</h3>
+            <p style="font-size:0.98rem; color:var(--ink-muted);">Simple teaching, weekly tests, and personal attention so every student excels in school and board exams.</p>
+            <div class="stat-grid">
+              <div class="stat">
+                <strong>1st – 12th</strong>
+                <span>All Classes Taught</span>
+              </div>
+              <div class="stat">
+                <strong>9 AM – 9 PM</strong>
+                <span>Open Every Day</span>
+              </div>
+              <div class="stat">
+                <strong>₹350 onwards</strong>
+                <span>Monthly Coaching</span>
+              </div>
+              <div class="stat">
+                <strong>Free Books</strong>
+                <span>9th to 12th Std</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="border-bottom:none;">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Why Families Choose Us</span>
+            <h2>Simple teaching. Caring teachers. Proven results.</h2>
+            <p>We make sure every student understands basics clearly, asks doubts freely, and achieves top scores.</p>
+          </div>
+          <div class="grid-3" style="margin-bottom:32px;">
+            <div class="card">
+              <span class="card-num">01</span>
+              <h3>Expert Faculty</h3>
+              <p>Led by Ram Sir, with specialized teachers for Maths and all rounder support for every subject.</p>
+            </div>
+            <div class="card">
+              <span class="card-num">02</span>
+              <h3>Free Study Books</h3>
+              <p>Special reference books and study materials provided for 9th, 10th, 11th &amp; 12th students.</p>
+            </div>
+            <div class="card">
+              <span class="card-num">03</span>
+              <h3>Outstanding Results</h3>
+              <p>Our toppers achieve up to 96% in 10th SSC and 90% in 12th HSC board examinations.</p>
+            </div>
+          </div>
+          <div class="page-switcher">
+            <button class="btn btn-outline" style="visibility: hidden;">← Previous</button>
+            <button class="btn btn-primary" data-goto="about">Next: About Us →</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 2: ABOUT US -->
+    <div id="page-about" class="page-view">
+      <section class="section" style="border-bottom:none;">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">About RV Tutorial</span>
+            <h2>Dedicated to shaping bright futures in Nallasopara.</h2>
+            <p>RV Tutorial in Santosh Bhuvan was founded with a single mission: to provide quality, affordable education right in our neighborhood so every child can reach their highest potential.</p>
+          </div>
+          <div class="grid-2" style="align-items:center; margin-bottom:32px;">
+            <div>
+              <p style="font-size: 1.05rem; color: var(--ink-muted); margin-bottom: 18px;">
+                Under the visionary leadership of <strong>Ram Sir</strong>, our tutorial has grown into a trusted sanctuary for students from 1st standard right up to junior college (12th std).
+              </p>
+              <p style="font-size: 1.05rem; color: var(--ink-muted); margin-bottom: 18px;">
+                We provide free study books and comprehensive notes for <strong>9th, 10th, 11th, and 12th standard students</strong> to ensure they have the absolute best resources for board success.
+              </p>
+              <div class="thought-box">
+                <p>“Education is the passport to the future, for tomorrow belongs to those who prepare for it today.”</p>
+                <div class="thought-author">— Ram Sir, Founder</div>
+              </div>
+            </div>
+            <div class="hero-card">
+              <h3 style="font-size:1.5rem; margin-bottom:16px;">Quick Facts</h3>
+              <ul class="price-list">
+                <li>Established in Santosh Bhuvan, Nallasopara</li>
+                <li>Classes open 9:00 AM to 9:00 PM daily</li>
+                <li>Free study books for 9th, 10th, 11th &amp; 12th std</li>
+                <li>Special focus on Maths &amp; Board preparation</li>
+              </ul>
+            </div>
+          </div>
+          <div class="page-switcher">
+            <button class="btn btn-outline" data-goto="home">← Back: Home</button>
+            <button class="btn btn-primary" data-goto="teachers">Next: Our Faculty →</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 3: OUR FACULTY -->
+    <div id="page-teachers" class="page-view">
+      <section class="section" style="border-bottom:none;">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Meet The Team</span>
+            <h2>Our passionate teachers &amp; mentors.</h2>
+            <p>Tap <strong>Upload Photo</strong> on any teacher’s card to upload their real photograph.</p>
+          </div>
+
+          <div class="grid-4" style="margin-bottom:32px;">
+            <!-- Ram Sir -->
+            <div class="faculty-card">
+              <div class="portrait-box" id="portrait-ram">
+                <svg viewBox="0 0 180 140" width="100%" height="100%" aria-label="Illustrated portrait of Ram Sir">
+                  <rect width="180" height="140" fill="#E2E8F0"/>
+                  <circle cx="90" cy="52" r="24" fill="#D4A373"/>
+                  <path d="M68 46 C68 24, 112 24, 112 46 C106 34, 74 34, 68 46 Z" fill="#0F172A"/>
+                  <rect x="78" y="48" width="9" height="6" rx="2" fill="none" stroke="#0F172A" stroke-width="1.8"/>
+                  <rect x="93" y="48" width="9" height="6" rx="2" fill="none" stroke="#0F172A" stroke-width="1.8"/>
+                  <line x1="87" y1="51" x2="93" y2="51" stroke="#0F172A" stroke-width="1.8"/>
+                  <path d="M50 140 C52 98, 72 86, 90 86 C108 86, 128 98, 130 140 Z" fill="#0F172A"/>
+                  <polygon points="84,86 90,104 96,86" fill="#102A56"/>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-ram" /></label>
+              </div>
+              <div class="faculty-body">
+                <span class="faculty-role">Owner &amp; Founder</span>
+                <h3>Ram Sir</h3>
+                <p>Guides every student with care, plans studies, and stays in close touch with parents.</p>
+              </div>
+            </div>
+
+            <!-- Gunja Miss -->
+            <div class="faculty-card">
+              <div class="portrait-box" id="portrait-gunja">
+                <svg viewBox="0 0 180 140" width="100%" height="100%" aria-label="Illustrated portrait of Gunja Miss">
+                  <rect width="180" height="140" fill="#E2E8F0"/>
+                  <path d="M62 56 C62 24, 118 24, 118 56 L122 92 L58 92 Z" fill="#1E293B"/>
+                  <circle cx="90" cy="54" r="22" fill="#E0B088"/>
+                  <path d="M72 48 C76 34, 104 34, 108 48" fill="none" stroke="#0F172A" stroke-width="6"/>
+                  <path d="M48 140 C52 96, 72 86, 90 86 C108 86, 128 96, 132 140 Z" fill="#102A56"/>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-gunja" /></label>
+              </div>
+              <div class="faculty-body">
+                <span class="faculty-role">Teacher</span>
+                <h3>Gunja Miss</h3>
+                <p>Explains every lesson gently and clearly so students learn comfortably at their own pace.</p>
+              </div>
+            </div>
+
+            <!-- Ankit Sir -->
+            <div class="faculty-card">
+              <div class="portrait-box" id="portrait-ankit">
+                <svg viewBox="0 0 180 140" width="100%" height="100%" aria-label="Illustrated portrait of Ankit Sir">
+                  <rect width="180" height="140" fill="#E2E8F0"/>
+                  <text x="16" y="28" fill="#94A3B8" font-size="16" font-family="serif">∑ π</text>
+                  <circle cx="90" cy="52" r="23" fill="#D4A373"/>
+                  <path d="M67 48 C67 25, 113 25, 113 48 C104 32, 76 32, 67 48 Z" fill="#0F172A"/>
+                  <path d="M52 140 C54 98, 72 86, 90 86 C108 86, 126 98, 128 140 Z" fill="#334155"/>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-ankit" /></label>
+              </div>
+              <div class="faculty-body">
+                <span class="faculty-role">Maths Special</span>
+                <h3>Ankit Sir</h3>
+                <p>Makes Maths simple and easy to score with step-by-step teaching and daily practice.</p>
+              </div>
+            </div>
+
+            <!-- Ansh Sir -->
+            <div class="faculty-card">
+              <div class="portrait-box" id="portrait-ansh">
+                <svg viewBox="0 0 180 140" width="100%" height="100%" aria-label="Illustrated portrait of Ansh Sir">
+                  <rect width="180" height="140" fill="#E2E8F0"/>
+                  <circle cx="90" cy="52" r="23" fill="#D9AB82"/>
+                  <path d="M66 47 C68 23, 112 23, 114 47 C106 33, 76 33, 66 47 Z" fill="#0F172A"/>
+                  <path d="M52 140 C54 98, 72 86, 90 86 C108 86, 126 98, 128 140 Z" fill="#166534"/>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-ansh" /></label>
+              </div>
+              <div class="faculty-body">
+                <span class="faculty-role">All Rounder</span>
+                <h3>Ansh Sir</h3>
+                <p>Helps students across all subjects with quick revisions, homework help, and doubt clearing.</p>
+              </div>
+            </div>
+          </div>
+          <div class="page-switcher">
+            <button class="btn btn-outline" data-goto="about">← Back: About</button>
+            <button class="btn btn-primary" data-goto="toppers10">Next: 10th Toppers →</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 4: 10TH STD TOPPERS -->
+    <div id="page-toppers10" class="page-view">
+      <section class="section" style="border-bottom:none;">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Excellence in SSC Board</span>
+            <h2>10th Std Toppers (Previous Year)</h2>
+            <p>Celebrating our hardworking students who achieved remarkable percentages in their 10th Std exams. Tap <strong>Upload Photo</strong> to add their pictures.</p>
+          </div>
+
+          <div class="grid-4" style="margin-bottom:20px;">
+            <!-- Rank 1 -->
+            <div class="topper-card">
+              <div class="portrait-box" id="portrait-topper10-1" style="position:relative;">
+                <span class="topper-rank">Rank 1</span>
+                <svg viewBox="0 0 180 140" width="100%" height="100%" aria-label="Student portrait">
+                  <rect width="180" height="140" fill="#E2E8F0"/>
+                  <circle cx="90" cy="52" r="22" fill="#E2BC94"/>
+                  <path d="M66 48 C68 25, 112 25, 114 48 C106 34, 74 34, 66 48 Z" fill="#0F172A"/>
+                  <path d="M52 140 C54 98, 72 86, 90 86 C108 86, 126 98, 128 140 Z" fill="#102A56"/>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-topper10-1" /></label>
+              </div>
+              <div class="topper-body">
+                <h3>Pritika Singh</h3>
+                <div class="topper-pct">96%</div>
+                <p style="font-size:0.85rem; color:var(--ink-muted); margin-top:4px;">10th Std SSC</p>
+              </div>
+            </div>
+
+            <!-- Rank 2 -->
+            <div class="topper-card">
+              <div class="portrait-box" id="portrait-topper10-2" style="position:relative;">
+                <span class="topper-rank">Rank 2</span>
+                <svg viewBox="0 0 180 140" width="100%" height="100%" aria-label="Student portrait">
+                  <rect width="180" height="140" fill="#E2E8F0"/>
+                  <circle cx="90" cy="52" r="22" fill="#D4A373"/>
+                  <path d="M66 48 C68 25, 112 25, 114 48 Z" fill="#0F172A"/>
+                  <path d="M52 140 C54 98, 72 86, 90 86 C108 86, 126 98, 128 140 Z" fill="#334155"/>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-topper10-2" /></label>
+              </div>
+              <div class="topper-body">
+                <h3>Soumya Yadav</h3>
+                <div class="topper-pct">93%</div>
+                <p style="font-size:0.85rem; color:var(--ink-muted); margin-top:4px;">10th Std SSC</p>
+              </div>
+            </div>
+
+            <!-- Rank 3 -->
+            <div class="topper-card">
+              <div class="portrait-box" id="portrait-topper10-3" style="position:relative;">
+                <span class="topper-rank">Rank 3</span>
+                <svg viewBox="0 0 180 140" width="100%" height="100%" aria-label="Student portrait">
+                  <rect width="180" height="140" fill="#E2E8F0"/>
+                  <circle cx="90" cy="52" r="22" fill="#E2BC94"/>
+                  <path d="M66 48 C68 25, 112 25, 114 48 Z" fill="#0F172A"/>
+                  <path d="M52 140 C54 98, 72 86, 90 86 C108 86, 126 98, 128 140 Z" fill="#166534"/>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-topper10-3" /></label>
+              </div>
+              <div class="topper-body">
+                <h3>Pooja Vishwakarma</h3>
+                <div class="topper-pct">90%</div>
+                <p style="font-size:0.85rem; color:var(--ink-muted); margin-top:4px;">10th Std SSC</p>
+              </div>
+            </div>
+
+            <!-- Rank 4 -->
+            <div class="topper-card">
+              <div class="portrait-box" id="portrait-topper10-4" style="position:relative;">
+                <span class="topper-rank">Rank 4</span>
+                <svg viewBox="0 0 180 140" width="100%" height="100%" aria-label="Student portrait">
+                  <rect width="180" height="140" fill="#E2E8F0"/>
+                  <circle cx="90" cy="52" r="22" fill="#D4A373"/>
+                  <path d="M66 48 C68 25, 112 25, 114 48 Z" fill="#0F172A"/>
+                  <path d="M52 140 C54 98, 72 86, 90 86 C108 86, 126 98, 128 140 Z" fill="#475569"/>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-topper10-4" /></label>
+              </div>
+              <div class="topper-body">
+                <h3>Nilam Singh</h3>
+                <div class="topper-pct">87%</div>
+                <p style="font-size:0.85rem; color:var(--ink-muted); margin-top:4px;">10th Std SSC</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rank 5 Card -->
+          <div style="margin-bottom: 32px; max-width: 270px;">
+            <div class="topper-card">
+              <div class="portrait-box" id="portrait-topper10-5" style="position:relative;">
+                <span class="topper-rank">Rank 5</span>
+                <svg viewBox="0 0 180 140" width="100%" height="100%" aria-label="Student portrait">
+                  <rect width="180" height="140" fill="#E2E8F0"/>
+                  <circle cx="90" cy="52" r="22" fill="#D4A373"/>
+                  <path d="M52 140 C54 98, 72 86, 90 86 C108 86, 126 98, 128 140 Z" fill="#0F172A"/>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-topper10-5" /></label>
+              </div>
+              <div class="topper-body">
+                <h3>Star Student</h3>
+                <div class="topper-pct">85%</div>
+                <p style="font-size:0.85rem; color:var(--ink-muted); margin-top:4px;">10th Std SSC</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-switcher">
+            <button class="btn btn-outline" data-goto="teachers">← Back: Faculty</button>
+            <button class="btn btn-primary" data-goto="toppers12">Next: 12th Toppers →</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 5: 12TH STD TOPPERS -->
+    <div id="page-toppers12" class="page-view">
+      <section class="section" style="border-bottom:none;">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Junior College Success</span>
+            <h2>12th Std Toppers (Previous Year)</h2>
+            <p>Our star performers in HSC Board examinations. Tap <strong>Upload Photo</strong> to update their portraits.</p>
+          </div>
+
+          <div class="grid-3" style="margin-bottom:32px;">
+            <!-- 12th Rank 1 -->
+            <div class="topper-card">
+              <div class="portrait-box" id="portrait-topper12-1" style="position:relative;">
+                <span class="topper-rank">Rank 1</span>
+                <svg viewBox="0 0 180 140" width="100%" height="100%" aria-label="Student portrait">
+                  <rect width="180" height="140" fill="#E2E8F0"/>
+                  <circle cx="90" cy="52" r="22" fill="#D4A373"/>
+                  <path d="M66 48 C68 25, 112 25, 114 48 Z" fill="#0F172A"/>
+                  <path d="M52 140 C54 98, 72 86, 90 86 C108 86, 126 98, 128 140 Z" fill="#102A56"/>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-topper12-1" /></label>
+              </div>
+              <div class="topper-body">
+                <h3>Pritam Singh</h3>
+                <div class="topper-pct">90%</div>
+                <p style="font-size:0.85rem; color:var(--ink-muted); margin-top:4px;">12th Std HSC</p>
+              </div>
+            </div>
+
+            <!-- 12th Rank 2 -->
+            <div class="topper-card">
+              <div class="portrait-box" id="portrait-topper12-2" style="position:relative;">
+                <span class="topper-rank">Rank 2</span>
+                <svg viewBox="0 0 180 140" width="100%" height="100%" aria-label="Student portrait">
+                  <rect width="180" height="140" fill="#E2E8F0"/>
+                  <circle cx="90" cy="52" r="22" fill="#E2BC94"/>
+                  <path d="M66 48 C68 25, 112 25, 114 48 Z" fill="#0F172A"/>
+                  <path d="M52 140 C54 98, 72 86, 90 86 C108 86, 126 98, 128 140 Z" fill="#334155"/>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-topper12-2" /></label>
+              </div>
+              <div class="topper-body">
+                <h3>Omkar Singh</h3>
+                <div class="topper-pct">85%</div>
+                <p style="font-size:0.85rem; color:var(--ink-muted); margin-top:4px;">12th Std HSC</p>
+              </div>
+            </div>
+
+            <!-- 12th Rank 3 -->
+            <div class="topper-card">
+              <div class="portrait-box" id="portrait-topper12-3" style="position:relative;">
+                <span class="topper-rank">Rank 3</span>
+                <svg viewBox="0 0 180 140" width="100%" height="100%" aria-label="Student portrait">
+                  <rect width="180" height="140" fill="#E2E8F0"/>
+                  <circle cx="90" cy="52" r="22" fill="#D9AB82"/>
+                  <path d="M66 48 C68 25, 112 25, 114 48 Z" fill="#0F172A"/>
+                  <path d="M52 140 C54 98, 72 86, 90 86 C108 86, 126 98, 128 140 Z" fill="#166534"/>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-topper12-3" /></label>
+              </div>
+              <div class="topper-body">
+                <h3>Ankit Singh</h3>
+                <div class="topper-pct">80%</div>
+                <p style="font-size:0.85rem; color:var(--ink-muted); margin-top:4px;">12th Std HSC</p>
+              </div>
+            </div>
+          </div>
+          <div class="page-switcher">
+            <button class="btn btn-outline" data-goto="toppers10">← Back: 10th Toppers</button>
+            <button class="btn btn-primary" data-goto="scholarship">Next: Scholarship Event →</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 6: SCHOLARSHIP EVENT -->
+    <div id="page-scholarship" class="page-view">
+      <section class="section" style="border-bottom:none;">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Special Guest Event</span>
+            <h2>Scholarship Guidance &amp; Seminar</h2>
+            <p>We organized a special scholarship seminar at RV Tutorial featuring expert guest speakers from outside to guide our students on competitive exams and scholarship opportunities. Tap <strong>Upload Photo</strong> to add event memories.</p>
+          </div>
+
+          <div class="grid-2" style="margin-bottom:32px;">
+            <!-- Scholarship Card 1 -->
+            <div class="card" style="padding: 0; overflow: hidden;">
+              <div class="portrait-box" id="portrait-scholarship1" style="aspect-ratio: 16/9; background:#E2E8F0;">
+                <svg viewBox="0 0 320 180" width="100%" height="100%" aria-label="Seminar illustration">
+                  <rect width="320" height="180" fill="#E2E8F0"/>
+                  <circle cx="160" cy="70" r="30" fill="#D4A373"/>
+                  <path d="M100 150 C120 120, 200 120, 220 150 Z" fill="#102A56"/>
+                  <text x="160" y="115" font-family="'Outfit', sans-serif" font-weight="700" font-size="16" fill="#0F172A" text-anchor="middle">Scholarship Seminar</text>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-scholarship1" /></label>
+              </div>
+              <div style="padding: 24px;">
+                <span class="badge">Guest Lecture</span>
+                <h3>Special Scholarship Guidance</h3>
+                <p>Expert educators visited RV Tutorial to conduct an inspiring seminar on scholarship tests, preparation strategy, and academic excellence.</p>
+              </div>
+            </div>
+
+            <!-- Scholarship Card 2 -->
+            <div class="card" style="padding: 0; overflow: hidden;">
+              <div class="portrait-box" id="portrait-scholarship2" style="aspect-ratio: 16/9; background:#E2E8F0;">
+                <svg viewBox="0 0 320 180" width="100%" height="100%" aria-label="Student interaction illustration">
+                  <rect width="320" height="180" fill="#E2E8F0"/>
+                  <circle cx="160" cy="70" r="30" fill="#166534"/>
+                  <path d="M100 150 C120 120, 200 120, 220 150 Z" fill="#22C55E"/>
+                  <text x="160" y="115" font-family="'Outfit', sans-serif" font-weight="700" font-size="16" fill="#0F172A" text-anchor="middle">Student Interaction</text>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-scholarship2" /></label>
+              </div>
+              <div style="padding: 24px;">
+                <span class="badge" style="background:#DCFCE7; color:#166534;">Interactive Session</span>
+                <h3>Student Q&amp;A &amp; Felicitation</h3>
+                <p>Students actively participated in the seminar, asking questions and learning valuable tips to secure state and national level scholarships.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-switcher">
+            <button class="btn btn-outline" data-goto="toppers12">← Back: 12th Toppers</button>
+            <button class="btn btn-primary" data-goto="celebrations">Next: Events &amp; Parties →</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 7: FAREWELL & 31ST DECEMBER PARTY -->
+    <div id="page-celebrations" class="page-view">
+      <section class="section" style="border-bottom:none;">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Memories &amp; Joy</span>
+            <h2>Farewell &amp; Celebration Gallery</h2>
+            <p>At RV Tutorial, we celebrate success together! Here are moments from our 10th Std Farewell and our 31st December party. Tap <strong>Upload Photo</strong> to add your event pictures.</p>
+          </div>
+
+          <div class="grid-2" style="margin-bottom:32px;">
+            <!-- Farewell Card -->
+            <div class="card" style="padding: 0; overflow: hidden;">
+              <div class="portrait-box" id="portrait-farewell" style="aspect-ratio: 16/9; background:#E2E8F0;">
+                <svg viewBox="0 0 320 180" width="100%" height="100%" aria-label="Farewell illustration">
+                  <rect width="320" height="180" fill="#E2E8F0"/>
+                  <circle cx="160" cy="70" r="30" fill="#FEF3C7"/>
+                  <path d="M100 150 C120 120, 200 120, 220 150 Z" fill="#102A56"/>
+                  <text x="160" y="110" font-family="'Outfit', sans-serif" font-weight="700" font-size="16" fill="#0F172A" text-anchor="middle">10th Std Farewell</text>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-farewell" /></label>
+              </div>
+              <div style="padding: 24px;">
+                <span class="badge">Special Memory</span>
+                <h3>10th Std Farewell Party</h3>
+                <p>Bidding an emotional and joyous goodbye to our graduating 10th standard batch with blessings and celebrations.</p>
+              </div>
+            </div>
+
+            <!-- 31st Party Card -->
+            <div class="card" style="padding: 0; overflow: hidden;">
+              <div class="portrait-box" id="portrait-party" style="aspect-ratio: 16/9; background:#E2E8F0;">
+                <svg viewBox="0 0 320 180" width="100%" height="100%" aria-label="Party illustration">
+                  <rect width="320" height="180" fill="#E2E8F0"/>
+                  <circle cx="160" cy="70" r="30" fill="#FEF3C7"/>
+                  <path d="M100 150 C120 120, 200 120, 220 150 Z" fill="#166534"/>
+                  <text x="160" y="110" font-family="'Outfit', sans-serif" font-weight="700" font-size="16" fill="#0F172A" text-anchor="middle">31st December Party</text>
+                </svg>
+                <label class="upload-pill">Upload Photo<input type="file" accept="image/*" data-target="portrait-party" /></label>
+              </div>
+              <div style="padding: 24px;">
+                <span class="badge" style="background:#DCFCE7; color:#166534;">New Year Eve</span>
+                <h3>31st December Celebration</h3>
+                <p>Wrapping up the year with fun, sweets, and joy together as the RV Tutorial family.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-switcher">
+            <button class="btn btn-outline" data-goto="scholarship">← Back: Scholarship</button>
+            <button class="btn btn-primary" data-goto="courses">Next: Fee Structure 💰 →</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 8: CLASSES & FEE STRUCTURE (PLACED AFTER EVENTS) -->
+    <div id="page-courses" class="page-view">
+      <section class="section" style="border-bottom:none;">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Complete Fee Structure</span>
+            <h2>Affordable Class Fees (1st to 12th Std)</h2>
+            <p>Open every day from <strong>9:00 AM to 9:00 PM</strong> at Santosh Bhuvan, Nallasopara. Choose monthly or yearly packages.</p>
+          </div>
+
+          <!-- Free Books Highlight Banner -->
+          <div class="book-banner">
+            <div class="book-banner-icon">📚</div>
+            <div>
+              <h3>Free Study Books Included!</h3>
+              <p>Special reference books, worksheets, and practice materials are provided <strong>FREE</strong> for students joining <strong>9th, 10th, 11th, and 12th standards</strong> at RV Tutorial.</p>
+            </div>
+          </div>
+
+          <!-- Fee Cards Grid -->
+          <div class="grid-3" style="margin-bottom:32px;">
+            
+            <!-- 1st Std -->
+            <div class="price-card">
+              <div>
+                <span class="badge">Primary</span>
+                <h3>1st Standard</h3>
+                <div class="price-amt">₹350 <span>/ month</span></div>
+                <ul class="price-list">
+                  <li>Strong basics &amp; reading</li>
+                  <li>Daily homework support</li>
+                </ul>
+              </div>
+              <a href="#contact" data-page="contact" class="btn btn-outline" style="width:100%; justify-content:center;">Join 1st Std</a>
+            </div>
+
+            <!-- 2nd Std -->
+            <div class="price-card">
+              <div>
+                <span class="badge">Primary</span>
+                <h3>2nd Standard</h3>
+                <div class="price-amt">₹400 <span>/ month</span></div>
+                <ul class="price-list">
+                  <li>Fundamental Maths &amp; English</li>
+                  <li>Regular practice &amp; care</li>
+                </ul>
+              </div>
+              <a href="#contact" data-page="contact" class="btn btn-outline" style="width:100%; justify-content:center;">Join 2nd Std</a>
+            </div>
+
+            <!-- 4th Std -->
+            <div class="price-card">
+              <div>
+                <span class="badge">Primary</span>
+                <h3>4th Standard</h3>
+                <div class="price-amt">₹450 <span>/ month</span></div>
+                <ul class="price-list">
+                  <li>Concept clarity in all subjects</li>
+                  <li>Weekly tests &amp; revision</li>
+                </ul>
+              </div>
+              <a href="#contact" data-page="contact" class="btn btn-outline" style="width:100%; justify-content:center;">Join 4th Std</a>
+            </div>
+
+            <!-- 5th Std -->
+            <div class="price-card">
+              <div>
+                <span class="badge">Middle School</span>
+                <h3>5th Standard</h3>
+                <div class="price-amt">₹450 <span>/ month</span></div>
+                <ul class="price-list">
+                  <li>Detailed chapter explanation</li>
+                  <li>Personal attention by teachers</li>
+                </ul>
+              </div>
+              <a href="#contact" data-page="contact" class="btn btn-outline" style="width:100%; justify-content:center;">Join 5th Std</a>
+            </div>
+
+            <!-- 6th Std -->
+            <div class="price-card">
+              <div>
+                <span class="badge">Middle School</span>
+                <h3>6th Standard</h3>
+                <div class="price-amt">₹500 <span>/ month</span></div>
+                <p style="font-size:0.9rem; color:var(--ink-muted); margin-top:4px;">Yearly option: <strong>₹5,000 / year</strong></p>
+                <ul class="price-list">
+                  <li>All subjects covered</li>
+                  <li>Special Maths practice</li>
+                </ul>
+              </div>
+              <a href="#contact" data-page="contact" class="btn btn-outline" style="width:100%; justify-content:center;">Join 6th Std</a>
+            </div>
+
+            <!-- 7th Std -->
+            <div class="price-card">
+              <div>
+                <span class="badge">Middle School</span>
+                <h3>7th Standard</h3>
+                <div class="price-amt">₹550 <span>/ month</span></div>
+                <p style="font-size:0.9rem; color:var(--ink-muted); margin-top:4px;">Yearly option: <strong>₹5,500 / year</strong></p>
+                <ul class="price-list">
+                  <li>Advanced school concepts</li>
+                  <li>Regular doubt clearing</li>
+                </ul>
+              </div>
+              <a href="#contact" data-page="contact" class="btn btn-outline" style="width:100%; justify-content:center;">Join 7th Std</a>
+            </div>
+
+            <!-- 8th Std -->
+            <div class="price-card">
+              <div>
+                <span class="badge">High School</span>
+                <h3>8th Standard</h3>
+                <div class="price-amt">₹600 <span>/ month</span></div>
+                <p style="font-size:0.9rem; color:var(--ink-muted); margin-top:4px;">Yearly option: <strong>₹6,500 / year</strong></p>
+                <ul class="price-list">
+                  <li>Strong foundation for high school</li>
+                  <li>Special focus on Science &amp; Maths</li>
+                </ul>
+              </div>
+              <a href="#contact" data-page="contact" class="btn btn-outline" style="width:100%; justify-content:center;">Join 8th Std</a>
+            </div>
+
+            <!-- 9th Std -->
+            <div class="price-card featured">
+              <div>
+                <span class="badge" style="background:var(--primary); color:#fff;">Free Study Books</span>
+                <h3>9th Standard</h3>
+                <div class="price-amt">₹700 <span>/ month</span></div>
+                <p style="font-size:0.9rem; color:var(--ink-muted); margin-top:4px;">Yearly option: <strong>₹7,500 / year</strong></p>
+                <ul class="price-list">
+                  <li>Free reference books included</li>
+                  <li>Pre-board preparation</li>
+                  <li>Rigorous test practice</li>
+                </ul>
+              </div>
+              <a href="#contact" data-page="contact" class="btn btn-primary" style="width:100%; justify-content:center;">Join 9th Std</a>
+            </div>
+
+            <!-- 10th Std -->
+            <div class="price-card featured">
+              <div>
+                <span class="badge" style="background:var(--primary); color:#fff;">SSC Board Special + Books</span>
+                <h3>10th Standard</h3>
+                <div class="price-amt">₹12,000 <span>/ year</span></div>
+                <p style="font-size:0.9rem; color:var(--ink-muted); margin-top:4px;">Yearly option: <strong>₹13,000 / year</strong> with full test series</p>
+                <ul class="price-list">
+                  <li><strong>Free Study Books &amp; Past Papers</strong></li>
+                  <li>Complete board syllabus coverage</li>
+                  <li>Ankit Sir’s special Maths coaching</li>
+                </ul>
+              </div>
+              <a href="#contact" data-page="contact" class="btn btn-primary" style="width:100%; justify-content:center;">Join 10th Board Batch</a>
+            </div>
+
+            <!-- 11th Std -->
+            <div class="price-card featured">
+              <div>
+                <span class="badge" style="background:var(--primary); color:#fff;">Junior College + Books</span>
+                <h3>11th Standard</h3>
+                <div class="price-amt">₹15,000 <span>/ year</span></div>
+                <ul class="price-list">
+                  <li><strong>Free reference books included</strong></li>
+                  <li>Junior college foundation</li>
+                  <li>Subject depth &amp; conceptual clarity</li>
+                </ul>
+              </div>
+              <a href="#contact" data-page="contact" class="btn btn-primary" style="width:100%; justify-content:center;">Join 11th Std</a>
+            </div>
+
+            <!-- 12th Std -->
+            <div class="price-card featured">
+              <div>
+                <span class="badge" style="background:var(--primary); color:#fff;">HSC Board Special + Books</span>
+                <h3>12th Standard</h3>
+                <div class="price-amt">₹18,000 <span>/ year</span></div>
+                <ul class="price-list">
+                  <li><strong>Free study books &amp; notes</strong></li>
+                  <li>Complete HSC board preparation</li>
+                  <li>Personal mentoring by Ram Sir</li>
+                </ul>
+              </div>
+              <a href="#contact" data-page="contact" class="btn btn-primary" style="width:100%; justify-content:center;">Join 12th HSC Batch</a>
+            </div>
+
+          </div>
+
+          <div class="page-switcher">
+            <button class="btn btn-outline" data-goto="celebrations">← Back: Events</button>
+            <button class="btn btn-primary" data-goto="thoughts">Next: Thoughts &amp; Script 💡 →</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 9: EDUCATION THOUGHTS & SCRIPT -->
+    <div id="page-thoughts" class="page-view">
+      <section class="section" style="border-bottom:none;">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Wisdom &amp; Guidance</span>
+            <h3>Education Thoughts &amp; Student Script</h3>
+            <p>Inspiring words and guidance script for students and parents associated with RV Tutorial.</p>
+          </div>
+
+          <div class="grid-2">
+            <div class="thought-box">
+              <p>“Hard work beats talent when talent doesn't work hard. Every student has the power to achieve 90%+ with regular daily practice.”</p>
+              <div class="thought-author">— Ram Sir</div>
+            </div>
+            <div class="thought-box" style="border-left-color: var(--green);">
+              <p>“Mathematics is not about numbers, equations, or algorithms: it is about understanding. Once you understand Ankit Sir’s tricks, Maths is your highest scoring subject.”</p>
+              <div class="thought-author">— Ankit Sir (Maths Special)</div>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top: 32px; margin-bottom: 32px; background: #F8FAFC;">
+            <h3 style="font-size: 1.4rem; margin-bottom: 12px; color: var(--primary);">Student Daily Success Pledge (Script)</h3>
+            <p style="font-size: 1.05rem; color: var(--ink); line-height: 1.8; font-style: italic;">
+              “I am a proud student of RV Tutorial, Santosh Bhuvan. Every day I attend classes from 9 AM to 9 PM with focus and dedication. I respect my teachers Ram Sir, Gunja Miss, Ankit Sir, and Ansh Sir. I practice Maths daily, revise my science chapters, and I am committed to scoring my best in board exams and making my parents proud.”
+            </p>
+          </div>
+
+          <div class="page-switcher">
+            <button class="btn btn-outline" data-goto="courses">← Back: Fees</button>
+            <button class="btn btn-primary" data-goto="contact">Next: Contact Us →</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 10: CONTACT US -->
+    <div id="page-contact" class="page-view">
+      <section class="section" style="border-bottom:none;">
+        <div class="container contact-grid" style="margin-bottom:32px;">
+          <div>
+            <span class="eyebrow">Talk to Us</span>
+            <h2 style="font-size:clamp(2.2rem, 3.6vw, 3rem); margin-bottom:14px;">We’d love to welcome your child.</h2>
+            <p style="color:var(--ink-muted); margin-bottom:28px;">Call us, send a quick WhatsApp message, or drop by our class in Santosh Bhuvan anytime between 9 AM and 9 PM.</p>
+
+            <div class="info-row">
+              <div>
+                <div class="info-label">Address</div>
+                <div class="info-val">Santosh Bhuvan, Nallasopara</div>
+              </div>
+            </div>
+            <div class="info-row">
+              <div>
+                <div class="info-label">Open Hours</div>
+                <div class="info-val">9:00 AM to 9:00 PM (Open Every Day)</div>
+              </div>
+            </div>
+            <div class="info-row">
+              <div>
+                <div class="info-label">Phone / WhatsApp</div>
+                <div class="info-val"><a href="#contact" style="color:var(--primary); font-weight:700;">+91 89487 20911</a></div>
+              </div>
+            </div>
+            <div class="btn-row" style="margin-top:28px;">
+              <a href="#contact" class="btn btn-outline">Call Now</a>
+              <a href="#contact" data-page="contact" class="btn btn-wa">Chat on WhatsApp</a>
+            </div>
+          </div>
+
+          <form class="enquiry" id="enquiryForm">
+            <h3 style="font-size:1.6rem;">Send Enquiry on WhatsApp</h3>
+            <p style="font-size:0.95rem; color:var(--ink-muted); margin-top:-6px;">Fill your details below and click the button to send directly to Ram Sir via WhatsApp.</p>
+            <div>
+              <label for="sname">Student’s Name</label>
+              <input type="text" id="sname" required placeholder="Type student name" />
+            </div>
+            <div>
+              <label for="sstd">Which Standard?</label>
+              <select id="sstd" required>
+                <option value="1st Std">1st Std</option>
+                <option value="2nd Std">2nd Std</option>
+                <option value="3rd Std">3rd Std</option>
+                <option value="4th Std">4th Std</option>
+                <option value="5th Std">5th Std</option>
+                <option value="6th Std">6th Std</option>
+                <option value="7th Std">7th Std</option>
+                <option value="8th Std">8th Std</option>
+                <option value="9th Std (Free Books)">9th Std (Free Books)</option>
+                <option value="10th Std (SSC + Free Books)" selected>10th Std (SSC + Free Books)</option>
+                <option value="11th Std (Free Books)">11th Std (Free Books)</option>
+                <option value="12th Std (HSC + Free Books)">12th Std (HSC + Free Books)</option>
+              </select>
+            </div>
+            <div>
+              <label for="sphone">Phone Number</label>
+              <input type="tel" id="sphone" required placeholder="Your mobile number" />
+            </div>
+            <div>
+              <label for="smsg">Additional Question (Optional)</label>
+              <textarea id="smsg" rows="2" placeholder="Preferred batch timing or fee question"></textarea>
+            </div>
+            <button type="submit" class="btn btn-wa" style="width:100%; justify-content:center;">💬 Send Enquiry on WhatsApp</button>
+            <p class="privacy-note">Privacy: Please share only the details needed for this enquiry. A parent or guardian should help younger students. Your details will be placed into a WhatsApp message; review it before pressing Send.</p>
+            <div class="form-msg" id="formMsg" role="status" aria-live="polite">Opening WhatsApp with your details... Click Send in WhatsApp to complete!</div>
+          </form>
+        </div>
+
+        <div class="container">
+          <div class="page-switcher">
+            <button class="btn btn-outline" data-goto="thoughts">← Back: Thoughts</button>
+            <button class="btn btn-primary" data-goto="home">Back to Home 🏠</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container foot-wrap">
+      <div><strong>RV Tutorial</strong> — Santosh Bhuvan, Nallasopara</div>
+      <div>Open Every Day • 9:00 AM – 9:00 PM • <a href="#contact">[Owner to confirm]</a></div>
+    </div>
+  </footer>
+
+  <script>
+    const navLinks = document.querySelectorAll('[data-page], [data-goto]');
+    const pageViews = document.querySelectorAll('.page-view');
+    const headerNavLinks = document.querySelectorAll('header .nav-link');
+    const menuBtn = document.getElementById('menuBtn');
+    const mainNav = document.getElementById('mainNav');
+
+    function showPage(pageId) {
+      pageViews.forEach(p => p.classList.toggle('active', p.id === 'page-' + pageId));
+      headerNavLinks.forEach(l => l.classList.toggle('active', l.dataset.page === pageId));
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    navLinks.forEach(el => {
+      el.addEventListener('click', (e) => {
+        const target = el.dataset.page || el.dataset.goto;
+        if (target) {
+          e.preventDefault();
+          showPage(target);
+        }
+      });
+    });
+
+    menuBtn.addEventListener('click', () => {
+      const isOpen = mainNav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    // Live photo upload handler for teachers, toppers, memories, scholarship, and logo
+    document.querySelectorAll('.upload-pill input[type="file"], .brand-logo-upload').forEach(input => {
+      input.addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        
+        if (input.classList.contains('brand-logo-upload')) {
+          reader.onload = (ev) => {
+            const logoBox = document.getElementById('headerLogoBox');
+            let img = logoBox.querySelector('img');
+            const svgLogo = logoBox.querySelector('svg');
+            if (svgLogo) svgLogo.remove();
+            if (!img) {
+              img = document.createElement('img');
+              logoBox.prepend(img);
+            }
+            img.src = ev.target.result;
+            img.alt = 'Class Logo';
+          };
+        } else {
+          reader.onload = (ev) => {
+            const targetBox = document.getElementById(input.dataset.target);
+            const oldSvg = targetBox.querySelector('svg');
+            if (oldSvg) oldSvg.remove();
+            let img = targetBox.querySelector('img');
+            if (!img) {
+              img = document.createElement('img');
+              targetBox.prepend(img);
+            }
+            img.src = ev.target.result;
+            img.alt = 'Uploaded Photo';
+          };
+        }
+        reader.readAsDataURL(file);
+      });
+    });
+
+    // WhatsApp enquiry form. Verify this number with the tutorial owner before publishing.
+    const form = document.getElementById('enquiryForm');
+    const formMsg = document.getElementById('formMsg');
+    const WHATSAPP_NUMBER = '918948720911'; // Number supplied for the tutorial; owner should verify before publishing.
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!form.reportValidity()) return;
+        const sname = document.getElementById('sname').value.trim();
+        const sstd = document.getElementById('sstd').value;
+        const sphone = document.getElementById('sphone').value.trim();
+        const smsg = document.getElementById('smsg').value.trim();
+        const message = [
+          'Hello, I would like to enquire about admission at RV Tutorial.',
+          '',
+          `Student Name: ${sname}`,
+          `Standard: ${sstd}`,
+          `Contact Number: ${sphone}`,
+          smsg ? `Question: ${smsg}` : ''
+        ].filter(Boolean).join('\n');
+        if (WHATSAPP_NUMBER.includes('X')) {
+          formMsg.textContent = 'If WhatsApp does not open, please contact the tutorial owner directly.';
+          formMsg.style.display = 'block';
+          return;
+        }
+        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+        const popup = window.open(url, '_blank', 'noopener,noreferrer');
+        if (!popup) { formMsg.textContent = 'Your browser blocked the new tab. Please allow pop-ups and try again.'; }
+        else { formMsg.textContent = 'WhatsApp opened with your enquiry. Review the message and press Send to complete it.'; }
+        formMsg.style.display = 'block';
+      });
+    }
+
+  </script>
+</body>
+</html>
